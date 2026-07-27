@@ -8,6 +8,10 @@
   <img src="assets/macromind_pipeline.png" alt="MacroMind method overview" width="100%">
 </p>
 
+## Demo 🎬✨
+
+[![MacroMind demo](demo/MacroMind_demo.gif)](demo/MacroMind_demo.mp4)
+
 ## Overview
 
 MacroMind separates decisions that benefit from language-model reasoning from
